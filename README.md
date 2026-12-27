@@ -8,7 +8,7 @@ familiar with [Git and Repo](https://source.android.com/setup/build/downloading)
 To initialize your local repository, run:
 
 ```bash
-repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen-qpr2 --git-lfs
+repo init -u https://github.com/Xms-labs/android_manifest.git -b seventeen-qpr2 --git-lfs
 ```
 
 Then, sync the repository:
@@ -28,7 +28,7 @@ source build/envsetup.sh
 After cloning the device-specific sources, use breakfast to configure the build for your device:
 
 ```bash
-breakfast devicecodename
+breakfast marble
 ```
 
 Start the compilation:
