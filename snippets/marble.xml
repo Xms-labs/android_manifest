@@ -36,13 +36,23 @@
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" remote="xms" revision="refs/heads/lineage-24.2" />
 
   <!-- Platform forks -->
+  <remove-project name="PixelOS-AOSP/android_bionic" />
+  <remove-project name="PixelOS-AOSP/android_build_soong" />
+  <remove-project name="PixelOS-AOSP/android_device_custom_sepolicy" />
+  <remove-project name="platform/external/rust/crates/openssl" />
   <remove-project name="PixelOS-AOSP/android_frameworks_base" />
   <remove-project name="PixelOS-AOSP/android_packages_apps_Settings" />
   <remove-project name="PixelOS-AOSP/android_system_core" />
+  <remove-project name="PixelOS-AOSP/android_system_security" />
   <remove-project name="PixelOS-AOSP/android_vendor_custom" />
+  <project path="bionic" name="android_bionic" remote="xms" groups="pdk" />
+  <project path="build/soong" name="android_build_soong" remote="xms" groups="pdk,tradefed,sysui-studio" />
+  <project path="device/custom/sepolicy" name="android_device_custom_sepolicy" remote="xms" />
+  <project path="external/rust/crates/openssl" name="android_external_rust_crates_openssl" remote="xms" groups="pdk" />
   <project path="frameworks/base" name="android_frameworks_base" remote="xms" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="xms" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
   <project path="system/core" name="android_system_core" remote="xms" groups="pdk" />
+  <project path="system/security" name="android_system_security" remote="xms" groups="pdk" />
   <project path="vendor/custom" name="android_vendor_custom" remote="xms" />
 
 </manifest>
