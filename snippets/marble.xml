@@ -33,7 +33,7 @@
   <remove-project name="PixelOS-External/android_hardware_qcom_display" path="hardware/qcom-caf/sm8450-6.6/display/hal" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="xms" revision="refs/heads/seventeen-qpr2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar" remote="xms" revision="refs/heads/seventeen-qpr2-caf-sm8450-6.6" />
-  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" remote="xms" revision="refs/heads/lineage-24.2" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" remote="xms" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
 
   <!-- Platform forks -->
   <remove-project name="PixelOS-AOSP/android_bionic" />
